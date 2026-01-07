@@ -1,0 +1,6 @@
+{
+  "name": "Pragati",
+  "age": 25,
+  "city": "Mumbai",
+  "role": "Java Developer"
+}
